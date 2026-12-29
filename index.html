@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en" data-mode="dark">
 <head>
+  <script>document.documentElement.classList.add('js');</script><noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>The Blaze (Bipul Kumar · BlazeNXT) — Telegram Bot Architect & Systems Engineer</title>
@@ -8,8 +9,9 @@
   <meta name="keywords" content="The Blaze, BlazeNXT, Bipul Kumar, BlazeAccStore, SGXCODEX, Telegram Bot Developer, Telegram Mini App, aiogram, Telethon, Flutter, VenomMusic, Devil AI, VibeTube" />
   <meta name="author" content="The Blaze (Bipul Kumar · BlazeNXT)" />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
-  <meta name="theme-color" content="#e11d2e" />
-  <link rel="icon" type="image/svg+xml" href="icons/blaze-crest.svg" />
+  <meta name="theme-color" content="#ff5a1f" />
+  <link rel="icon" type="image/png" href="logo.png" />
+  <link rel="apple-touch-icon" href="logo.png" />
   <link rel="manifest" href="site.webmanifest" />
   <link rel="canonical" href="https://blazenxt.github.io/" />
   <meta property="og:site_name" content="The Blaze · BlazeNXT" />
@@ -25,10 +27,12 @@
   <link rel="stylesheet" href="assets/style.css" />
 </head>
 <body>
+<div id="scrollProg"></div>
+<div class="bg-orbs" aria-hidden="true"><span></span><span></span></div>
 <div class="nav-shell">
   <nav class="nav" aria-label="Primary Navigation">
     <a class="brand" href="index.html">
-      <img src="icons/blaze-crest.svg" alt="The Blaze Crest" />
+      <img src="logo.png" alt="The Blaze Logo" class="brand-logo" />
       <span>The <i>Blaze</i></span>
     </a>
     <div class="nav-links">
@@ -76,7 +80,7 @@
           <div class="t-ok">The Blaze (Bipul Kumar) &mdash; Bot Architect &amp; Systems Engineer</div>
           <div style="margin-top:8px"><span class="t-prompt">blazenxt@arch-vps:~$</span> <span class="t-cmd">systemctl status blaze-store-bot</span></div>
           <div class="t-ok">&#9679; active (running) &mdash; Mini App + VoltX Live OTP + 777000 Reader</div>
-          <div style="margin-top:8px"><span class="t-dim">Click any command chip below to query live diagnostics:</span></div>
+          <div style="margin-top:8px"><span class="t-dim">Click any command chip below to query live diagnostics:</span><span class="t-caret" aria-hidden="true"></span></div>
         </div>
         <div class="term-bar">
           <button class="t-chip" onclick="runTermCmd('ping')">ping</button>

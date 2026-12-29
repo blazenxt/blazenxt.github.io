@@ -1,21 +1,21 @@
 <div align="center">
 
-<img src="icons/blaze-crest.svg" alt="The Blaze Crest" width="84" height="84" />
+<img src="logo.png" alt="The Blaze Logo" width="84" height="84" />
 
 # The Blaze · BlazeNXT Portfolio
 
 ### Telegram Bot Architect, Mini App Engineer & Systems Developer (`blazenxt.github.io`)
 
-[![Live Portfolio](https://img.shields.io/badge/Portfolio-blazenxt.github.io-E11D2E?style=for-the-badge&logo=githubpages&logoColor=white)](https://blazenxt.github.io/)
+[![Live Portfolio](https://img.shields.io/badge/Portfolio-blazenxt.github.io-FF5A1F?style=for-the-badge&logo=githubpages&logoColor=white)](https://blazenxt.github.io/)
 [![BlazeAccStore](https://img.shields.io/badge/Featured-BlazeAccStore%20v2.0.0-181717?style=for-the-badge&logo=telegram&logoColor=white)](https://blazenxt.github.io/BlazeAccStore/)
-[![GitHub Followers](https://img.shields.io/github/followers/blazenxt?style=for-the-badge&logo=github&color=F59E0B)](https://github.com/blazenxt)
+[![GitHub Followers](https://img.shields.io/github/followers/blazenxt?style=for-the-badge&logo=github&color=FFB020)](https://github.com/blazenxt)
 [![Contact Telegram](https://img.shields.io/badge/Telegram-%40blaze__nxt-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/blaze_nxt)
 
 </div>
 
 ---
 
-Personal developer portfolio and technical showcase of **The Blaze (Bipul Kumar · BlazeNXT)** — redesigned from the ground up with a modular dark-first crimson-obsidian glassmorphic UI, full Light/Dark theme persistence, custom multi-layer vector SVGs (zero Unicode emojis), interactive Arch-VPS terminal, and live GitHub telemetry.
+Personal developer portfolio and technical showcase of **The Blaze (Bipul Kumar · BlazeNXT)** — redesigned from the ground up with a modular dark-first blazing obsidian & ember-gold animated glass UI, full Light/Dark theme persistence, custom multi-layer vector SVGs (zero Unicode emojis), interactive Arch-VPS terminal, and live GitHub telemetry.
 
 ---
 
@@ -46,7 +46,7 @@ blazenxt.github.io/
 ├── contact.html            # Telegram (@blaze_nxt), Email & GitHub direct channels
 ├── 404.html                # Glassmorphic 404 fallback page
 ├── assets/
-│   ├── style.css           # Shared crimson-obsidian glass design system (Dark/Light toggle)
+│   ├── style.css           # Blazing obsidian & ember-gold glass UI + scroll reveal animations (Dark/Light toggle)
 │   └── app.js              # Theme persistence, interactive terminal, live GitHub & filters
 ├── icons/                  # Detailed vector SVG icon set (zero Unicode emojis)
 ├── previews/               # Optimized high-res preview captures (incl. blazeaccstore.jpg)

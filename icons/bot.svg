@@ -1,7 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
-  <rect x="4" y="8" width="24" height="18" rx="6" fill="#180a0e" stroke="#ff5e6c" stroke-width="2"/>
-  <path d="M16 3v5" stroke="#ffd166" stroke-width="2" stroke-linecap="round"/>
-  <circle cx="16" cy="3" r="2" fill="#ffd166"/>
-  <circle cx="11.5" cy="16.5" r="2.3" fill="#ff5e6c"/><circle cx="20.5" cy="16.5" r="2.3" fill="#38bdf8"/>
-  <path d="M11.5 22h9" stroke="#e2e8f0" stroke-width="2" stroke-linecap="round"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none"><rect x="4" y="8" width="24" height="18" rx="6" fill="#180a05" stroke="#ff6b2b" stroke-width="2"/><path d="M16 3v5" stroke="#ffb020" stroke-width="2" stroke-linecap="round"/><circle cx="16" cy="3" r="2" fill="#ffb020"/><circle cx="11.5" cy="16.5" r="2.3" fill="#ff5a1f"/><circle cx="20.5" cy="16.5" r="2.3" fill="#ffb020"/><path d="M11.5 22h9" stroke="#fff3e6" stroke-width="2" stroke-linecap="round"/></svg>

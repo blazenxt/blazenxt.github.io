@@ -1,11 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
-  <defs>
-    <linearGradient id="bs" x1="16" y1="8" x2="112" y2="120" gradientUnits="userSpaceOnUse"><stop stop-color="#ff5263"/><stop offset=".45" stop-color="#e1162b"/><stop offset="1" stop-color="#7a0612"/></linearGradient>
-    <linearGradient id="bc" x1="36" y1="28" x2="92" y2="100" gradientUnits="userSpaceOnUse"><stop stop-color="#2a0a10"/><stop offset="1" stop-color="#0b0204"/></linearGradient>
-    <linearGradient id="bb" x1="44" y1="32" x2="84" y2="96" gradientUnits="userSpaceOnUse"><stop stop-color="#ffffff"/><stop offset=".55" stop-color="#fff0c0"/><stop offset="1" stop-color="#ffb838"/></linearGradient>
-  </defs>
-  <path d="M64 8L108 26V64C108 92 88 111 64 120C40 111 20 92 20 64V26L64 8Z" fill="url(#bs)" stroke="rgba(255,255,255,.45)" stroke-width="2.5"/>
-  <path d="M64 22L96 35V63C96 84 81 99 64 106C47 99 32 84 32 63V35L64 22Z" fill="url(#bc)" stroke="#ff7a8a" stroke-opacity=".55" stroke-width="2"/>
-  <path d="M43 58L37 64L43 70M85 58L91 64L85 70" stroke="#ffd166" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M74 34L49 62H65L54 94L81 64H64L74 34Z" fill="url(#bb)"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none"><defs><linearGradient id="bs" x1="16" y1="8" x2="112" y2="120" gradientUnits="userSpaceOnUse"><stop stop-color="#ffb020"/><stop offset=".48" stop-color="#ff5a1f"/><stop offset="1" stop-color="#d91b42"/></linearGradient><linearGradient id="bc" x1="36" y1="28" x2="92" y2="100" gradientUnits="userSpaceOnUse"><stop stop-color="#220d05"/><stop offset="1" stop-color="#080305"/></linearGradient><linearGradient id="bb" x1="44" y1="32" x2="84" y2="96" gradientUnits="userSpaceOnUse"><stop stop-color="#ffffff"/><stop offset=".5" stop-color="#ffecb3"/><stop offset="1" stop-color="#ff7b1c"/></linearGradient></defs><path d="M64 8L108 26V64C108 92 88 111 64 120C40 111 20 92 20 64V26L64 8Z" fill="url(#bs)" stroke="rgba(255,255,255,.45)" stroke-width="2.5"/><path d="M64 22L96 35V63C96 84 81 99 64 106C47 99 32 84 32 63V35L64 22Z" fill="url(#bc)" stroke="#ffb020" stroke-opacity=".6" stroke-width="2"/><path d="M43 58L37 64L43 70M85 58L91 64L85 70" stroke="#ffb020" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M74 34L49 62H65L54 94L81 64H64L74 34Z" fill="url(#bb)"/></svg>

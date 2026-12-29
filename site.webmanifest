@@ -1,11 +1,11 @@
 {
-  "name": "BlazeNXT - Bipul Kumar Portfolio",
-  "short_name": "BlazeNXT",
-  "description": "Portfolio of Bipul Kumar (BlazeNXT) — Telegram bots, AI assistants, Flutter apps & full-stack web platforms.",
+  "name": "The Blaze - Bipul Kumar (BlazeNXT)",
+  "short_name": "The Blaze",
+  "description": "Portfolio of The Blaze (Bipul Kumar / BlazeNXT) — 24/7 Telegram bots, Mini Apps, Flutter apps & open-source systems.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#0a0e1a",
-  "theme_color": "#0a0e1a",
+  "background_color": "#07040a",
+  "theme_color": "#ff5a1f",
   "orientation": "portrait",
   "icons": [
     {
