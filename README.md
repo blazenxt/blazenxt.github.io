@@ -8,7 +8,7 @@
 
 [![Live Portfolio](https://img.shields.io/badge/Portfolio-blazenxt.github.io-FF5A1F?style=for-the-badge&logo=githubpages&logoColor=white)](https://blazenxt.github.io/)
 [![BlazeAccStore](https://img.shields.io/badge/Featured-BlazeAccStore%20v2.0.0-181717?style=for-the-badge&logo=telegram&logoColor=white)](https://blazenxt.github.io/BlazeAccStore/)
-[![GitHub Followers](https://img.shields.io/github/followers/blazenxt?style=for-the-badge&logo=github&color=FFB020)](https://github.com/blazenxt)
+[![GitHub Followers](https://img.shields.io/badge/Followers-2-FFB020?style=for-the-badge&logo=github&logoColor=white)](https://github.com/blazenxt?tab=followers)
 [![Contact Telegram](https://img.shields.io/badge/Telegram-%40blaze__nxt-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/blaze_nxt)
 
 </div>
