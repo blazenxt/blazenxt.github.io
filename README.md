@@ -19,7 +19,7 @@ Personal developer portfolio and technical showcase of **The Blaze (Bipul Kumar 
 
 ---
 
-## <img src="icons/spark.svg" alt="" width="20" height="20" align="absmiddle" /> Flagship Products (10 Open-Source Releases)
+## <img src="icons/spark.svg" alt="" width="20" height="20" align="absmiddle" /> Flagship Products (9 Open-Source Releases)
 
 | Product | Category | Stack | Links |
 | :--- | :--- | :--- | :--- |
@@ -31,7 +31,6 @@ Personal developer portfolio and technical showcase of **The Blaze (Bipul Kumar 
 | **vault100** | Zero-Knowledge Encryption | JavaScript, XChaCha20, AES-256-GCM, Argon2id | [Code](https://github.com/blazenxt/vault100) |
 | **RickyCC** | Telegram Refer & Unlock Bot | Go, MongoDB, Docker | [Code](https://github.com/blazenxt/RickyCC) |
 | **tv-browser** | Android TV Remote Browser | Flutter, Dart, Leanback WebView | [Code](https://github.com/blazenxt/tv-browser) |
-| **AniMela** | Anime Discovery Platform | Next.js, TypeScript, Tailwind CSS | [Code](https://github.com/blazenxt/AniMela) |
 | **Ray Music** | Lightweight Web Audio Player | TypeScript, HTML5 Audio | [Website](https://venomm.dpdns.org/ray) |
 
 ---
@@ -41,7 +40,7 @@ Personal developer portfolio and technical showcase of **The Blaze (Bipul Kumar 
 ```text
 blazenxt.github.io/
 ├── index.html              # Bento hero, Arch-VPS terminal, Flagships, Shelf & live telemetry
-├── projects.html           # Searchable & filterable catalog (?cat= / ?q=) for all 10 products
+├── projects.html           # Searchable & filterable catalog (?cat= / ?q=) for all 9 products
 ├── about.html              # Developer bio, 4 focus pillars & career milestones
 ├── blog.html               # Technical case studies & engineering deep dives
 ├── contact.html            # Telegram (@blaze_nxt), Email & GitHub direct channels

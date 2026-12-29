@@ -25,7 +25,7 @@
       '2. VenomMusic — Ad-free 320kbps streaming (TypeScript / Android APK)',
       '3. Devil AI — Pure PHP AI engine (Gemini / Groq / OpenAI)',
       '4. VibeTube — Open-source Flutter YouTube client (PiP + SponsorBlock)',
-      '<span class="t-dim">Open projects.html to search all 10 open-source products.</span>',
+      '<span class="t-dim">Open projects.html to search all 9 open-source products.</span>',
     ],
     stack: [
       'Languages: Python 3.12, TypeScript, Dart, PHP 8.2, Go',
