@@ -10,7 +10,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://blazenxt.in/" />
     <xhtml:link rel="alternate" href="https://blazenxt.com/" />
     <xhtml:link rel="alternate" href="https://blazenxt.github.io/" />
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -32,7 +32,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://blazenxt.in/projects.html" />
     <xhtml:link rel="alternate" href="https://blazenxt.com/projects.html" />
     <xhtml:link rel="alternate" href="https://blazenxt.github.io/projects.html" />
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -55,6 +55,11 @@
       <image:title>vault100 Zero-Knowledge Encryption</image:title>
       <image:caption>vault100 — Client-side AES-256 and XChaCha20 file encryption</image:caption>
     </image:image>
+    <image:image>
+      <image:loc>https://blazenxt.in/previews/blazeaccstore.jpg</image:loc>
+      <image:title>BlazeAccStore SGXCODEX Telegram Bot &amp; Mini App</image:title>
+      <image:caption>BlazeAccStore SGXCODEX &mdash; Telegram Mini App Store and Live OTP Engine</image:caption>
+    </image:image>
   </url>
 
   <!-- 3. Dev Journal / Blog -->
@@ -64,7 +69,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://blazenxt.in/blog.html" />
     <xhtml:link rel="alternate" href="https://blazenxt.com/blog.html" />
     <xhtml:link rel="alternate" href="https://blazenxt.github.io/blog.html" />
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -76,7 +81,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://blazenxt.in/about.html" />
     <xhtml:link rel="alternate" href="https://blazenxt.com/about.html" />
     <xhtml:link rel="alternate" href="https://blazenxt.github.io/about.html" />
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -92,7 +97,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://blazenxt.in/contact.html" />
     <xhtml:link rel="alternate" href="https://blazenxt.com/contact.html" />
     <xhtml:link rel="alternate" href="https://blazenxt.github.io/contact.html" />
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -100,7 +105,7 @@
   <!-- 6. LLM Machine-Readable Index -->
   <url>
     <loc>https://blazenxt.in/llms.txt</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -108,7 +113,7 @@
   <!-- 7. Full LLM Documentation -->
   <url>
     <loc>https://blazenxt.in/llms-full.txt</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>

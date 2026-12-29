@@ -93,6 +93,13 @@
 - **Tech Stack**: Next.js, React, TypeScript, Tailwind CSS
 - **Repository**: [https://github.com/blazenxt/AniMela](https://github.com/blazenxt/AniMela)
 
+### 10. BlazeAccStore · SGXCODEX — Telegram Account Store & Mini App
+- **Category**: Telegram Bot / Mini App / E-Commerce Automation
+- **Description**: Open-source Telegram Storefront & Mini App Web Store built on aiogram v3, aiohttp (?p= MPA routing), Telethon (777000 OTP extraction), and aiosqlite with VoltX Live OTP routes, USD/INR live FX, UPI QR & Crypto payments.
+- **Tech Stack**: Python, aiogram v3, aiohttp, Telethon, aiosqlite, Docker / GHCR
+- **Live Site**: [https://blazenxt.github.io/BlazeAccStore/](https://blazenxt.github.io/BlazeAccStore/)
+- **Repository**: [https://github.com/blazenxt/BlazeAccStore](https://github.com/blazenxt/BlazeAccStore)
+
 ---
 
 ## Portfolio Sitemap & Navigational Reference
